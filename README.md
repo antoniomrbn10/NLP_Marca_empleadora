@@ -86,5 +86,5 @@ El sentimiento se guarda en `sentimiento_cache.parquet`. La caché solo comprueb
 - Las versiones de las librerías no están fijadas, por lo que los topics pueden variar entre ejecuciones.
 
 ## Autor
+Antonio Miguel Rodríguez Basilico Narducci
 
-AntonioMRBN
